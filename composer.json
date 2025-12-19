@@ -1,0 +1,20 @@
+{
+    "name": "pizza-app/pizza-order",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "PizzaApp\\": "src/"
+        }
+    },
+    "require": {
+        "leva/pizza-library": "dev-master"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "path",
+            "url": "./pizza-library"
+        }
+    ]
+}

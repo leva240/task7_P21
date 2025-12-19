@@ -1,0 +1,31 @@
+{
+    "packages": [
+        {
+            "name": "leva/pizza-library",
+            "version": "dev-master",
+            "version_normalized": "dev-master",
+            "dist": {
+                "type": "path",
+                "url": "./pizza-library",
+                "reference": "6aeec3964d943a1b578d5bbd163dbba737cf4aaf"
+            },
+            "require": {
+                "php": ">=8.0"
+            },
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "PizzaLibrary\\": "src/"
+                }
+            },
+            "description": "Pizza Library for PizzaStore pattern",
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../leva/pizza-library"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}
